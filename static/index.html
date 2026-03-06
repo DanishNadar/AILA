@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AILA — Fluid Conversation</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>AILA — Fluid Conversation</h1>
+      <p class="sub">Fast path: browser speech recognition → fast local model → sentence-based browser speech</p>
+    </header>
+
+    <section class="bar">
+      <div class="field grow">
+        <label for="scenario">Scenario</label>
+        <select id="scenario"></select>
+      </div>
+
+      <div class="toggle">
+        <input type="checkbox" id="useBrowserSTT" checked />
+        <label for="useBrowserSTT">Use fastest browser speech input</label>
+      </div>
+
+      <div class="toggle">
+        <input type="checkbox" id="speak" checked />
+        <label for="speak">Speak replies</label>
+      </div>
+
+      <button id="recordBtn" class="btn">Start</button>
+      <div id="status" class="status">Idle</div>
+    </section>
+
+    <section class="chat">
+      <div id="log" class="log" aria-live="polite"></div>
+    </section>
+
+    <footer>
+      <small>Open the browser console and backend terminal to watch every step and timing print.</small>
+    </footer>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
